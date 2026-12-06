@@ -248,6 +248,7 @@ HEADER / ABOUT US ↓
     justify-content: space-between;
 }
 
+
 .header__description {
     width: 40%
 }
@@ -324,7 +325,14 @@ letter-spacing: 0.6px;
     opacity: 0.5;
 }
 
+@medua (max-width: 1200px) {
+.header__img--wrapper
+display: flex;
+justify-content: flex-end;
+}
+
 .header__img--wrapper {
+
     width: calc(100%
     -
     40%);
