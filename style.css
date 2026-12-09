@@ -248,9 +248,10 @@ HEADER / ABOUT US ↓
     justify-content: space-between;
 }
 
-header.row{
+header .row {
     display: flex;
 }
+
 .header__description {
     width: 40%
 }
