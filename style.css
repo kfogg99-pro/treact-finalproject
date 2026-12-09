@@ -242,13 +242,15 @@ HEADER / ABOUT US ↓
 */
 
 
-.header .row {
+.header.row {
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
-
+header.row{
+    display: flex;
+}
 .header__description {
     width: 40%
 }
